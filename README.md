@@ -41,32 +41,10 @@ be identified, and how useful software can make complex information easier to un
 
 ## Featured projects
 
-<div align="center">
-
-<a href="https://github.com/LordXapose/endpoint-sentinel">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=LordXapose&repo=endpoint-sentinel&theme=github_dark&hide_border=true" alt="Endpoint Sentinel project card" />
-</a>
-<a href="https://github.com/LordXapose/threat-graph">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=LordXapose&repo=threat-graph&theme=github_dark&hide_border=true" alt="ThreatGraph project card" />
-</a>
-
-<a href="https://github.com/LordXapose/Scopex">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=LordXapose&repo=Scopex&theme=github_dark&hide_border=true" alt="Scopex project card" />
-</a>
-<a href="https://github.com/LordXapose/s0nar">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=LordXapose&repo=s0nar&theme=github_dark&hide_border=true" alt="S0NAR project card" />
-</a>
-
-</div>
-
-| Project | Focus |
+| **[Endpoint Sentinel](https://github.com/LordXapose/endpoint-sentinel)**<br>Linux endpoint telemetry, behavioral baselines, and alerting | **[ThreatGraph](https://github.com/LordXapose/threat-graph)**<br>MITRE ATT&CK exploration and detection engineering API |
 | --- | --- |
-| [Endpoint Sentinel](https://github.com/LordXapose/endpoint-sentinel) | Linux endpoint telemetry, behavioral baselines, and alerting |
-| [ThreatGraph](https://github.com/LordXapose/threat-graph) | MITRE ATT&CK exploration and detection engineering API |
-| [Scopex](https://github.com/LordXapose/Scopex) | External attack-surface intelligence and infrastructure monitoring |
-| [IRIS](https://github.com/LordXapose/IRIS) | Internal attack-surface management for authorized environments |
-| [S0NAR](https://github.com/LordXapose/s0nar) | Reconnaissance and vulnerability-scanning platform |
-| [NEXUS](https://github.com/LordXapose/NEXUS) | Financial data and intelligence workstation |
+| **[Scopex](https://github.com/LordXapose/Scopex)**<br>External attack-surface intelligence and infrastructure monitoring | **[IRIS](https://github.com/LordXapose/IRIS)**<br>Internal attack-surface management for authorized environments |
+| **[S0NAR](https://github.com/LordXapose/s0nar)**<br>Reconnaissance and vulnerability-scanning platform | **[NEXUS](https://github.com/LordXapose/NEXUS)**<br>Financial data and intelligence workstation |
 
 ## Security engineering
 
@@ -130,12 +108,15 @@ systems, investigating events, and presenting complex information in a useful wa
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=LordXapose&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub contribution and repository statistics" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LordXapose&layout=compact&theme=github_dark&hide_border=true" alt="Most used programming languages" />
-
-<br /><br />
-
-<img src="https://streak-stats.demolab.com?user=LordXapose&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+<a href="https://github.com/LordXapose">
+  <img src="https://img.shields.io/github/followers/LordXapose?label=FOLLOWERS&style=for-the-badge&color=111827&labelColor=0B1220" alt="GitHub followers" />
+</a>
+<a href="https://github.com/LordXapose?tab=repositories">
+  <img src="https://img.shields.io/github/stars/LordXapose?label=STARS&style=for-the-badge&color=111827&labelColor=0B1220" alt="GitHub stars" />
+</a>
+<a href="https://github.com/LordXapose/LordXapose">
+  <img src="https://img.shields.io/github/commit-activity/y/LordXapose/LordXapose?label=PROFILE%20REPO%20COMMITS&style=for-the-badge" alt="Profile repository commits this year" />
+</a>
 
 </div>
 
